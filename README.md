@@ -5,7 +5,7 @@ An intelligent, full-stack support ticket management platform built with **Java 
 
 ## 🌐 Live Demo
 
-* **Application URL:** <https://ai-powered-ticket-automation-system.onrender.com/dashboard/user.html>
+* **Application URL:** <https://ai-powered-ticket-automation-system.onrender.com>
 
 ## ✨ Features
 
